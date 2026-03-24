@@ -19,3 +19,13 @@ def build_order_created_event(order_id: int, status: str) -> OutboxEvent:
             "status": status,
         },
     )
+
+
+def build_order_updated_event(order_id: int, status: str) -> OutboxEvent:
+    return OutboxEvent(
+        event_type="order.updated",
+        payload={
+            "order_id": order_id,
+            "status": status,
+        },
+    )

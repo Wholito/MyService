@@ -5,33 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a8d94abd-217c-4b36-b719-a48516ed13b5" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/MyService.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/core/config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/core/database.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/core/deps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/core/email.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/core/rabbitmq.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/crud/order.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/models/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/models/order.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/models/outbox.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/routers/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/routers/orders.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/schemas/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/schemas/order.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/_init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/order_events.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/order_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/workers/outbox_worker.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consumer.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/outbox_publisher.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test-orders.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,6 +22,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Wholito"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Wholito/MyService.git",
+    "accountId": "a0d297f8-9f71-48bb-a917-3686b7780f9c"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -58,16 +44,17 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.order_events.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "Python.order_events.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/MyService"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -83,6 +70,15 @@
       <option name="presentableId" value="Default" />
       <updated>1769427327328</updated>
     </task>
+    <task id="LOCAL-00001" summary=".">
+      <option name="closed" value="true" />
+      <created>1772307478127</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1772307478127</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -95,5 +91,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="." />
+    <option name="LAST_COMMIT_MESSAGE" value="." />
   </component>
 </project>

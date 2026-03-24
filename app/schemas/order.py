@@ -6,6 +6,12 @@ class OrderCreate(BaseModel):
     title: str
     quantity: int
 
+
+class OrderUpdate(BaseModel):
+    title: str | None = None
+    quantity: int | None = None
+    status: OrderStatus | None = None
+
 class OrderRead(BaseModel):
     id: int
     title: str
